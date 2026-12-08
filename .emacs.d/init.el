@@ -24,6 +24,8 @@
 (add-hook 'compilation-filter-hook 'ansi-color-compilation-filter)
 (setq-default compilation-scroll-output t)
 
+;; (require 'ansi-color)
+
 (load "~/.emacs.d/sbn-target.el")
 (load "~/.emacs.d/sbn-custom.el")
 (load "~/.emacs.d/sbn-python.el")
