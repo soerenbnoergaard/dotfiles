@@ -10,8 +10,9 @@
 (setq make-backup-files nil)
 (setq-default truncate-lines t)
 (setq-default indent-tabs-mode nil)
-(setq-default show-trailing-whitespace t)
 (setq-default auto-revert-check-vc-info t)
+(setq-default show-trailing-whitespace t)
+(add-hook 'compilation-mode-hook (lambda () (setq-local show-trailing-whitespace nil)))
 
 (tool-bar-mode 0)
 (menu-bar-mode 1)
