@@ -5,4 +5,7 @@
 (autoload 'dockerfile-mode "dockerfile-mode" "Major mode for Dockerfile" t)
 (add-to-list 'auto-mode-alist '("\\Dockerfile\\'" . dockerfile-mode))
 
+(require 'yaml-mode)
+(add-to-list 'auto-mode-alist '("\\.yml\\'" . yaml-mode))
+
 (require 'cmake-mode)
